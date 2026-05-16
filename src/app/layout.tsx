@@ -22,6 +22,7 @@ export const metadata: Metadata = {
     languages: { en: "/", "zh-CN": "/", "x-default": "/" },
   },
   openGraph: {
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "Sanyuan · 三元 — Triadic Atlas" }],
     title: "Sanyuan · 三元 — The Triadic Atlas",
     description:
       "Truth · Goodness · Beauty — the trinity behind every domain. From democracy to GPT, from quantum to blockchain.",
@@ -32,6 +33,7 @@ export const metadata: Metadata = {
     alternateLocale: ["zh_CN"],
   },
   twitter: {
+    images: ["/twitter-image.png"],
     card: "summary_large_image",
     title: "Sanyuan · 三元",
     description:

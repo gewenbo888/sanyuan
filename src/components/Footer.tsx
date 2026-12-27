@@ -43,8 +43,8 @@ export default function Footer() {
           </h4>
           <ul className="space-y-2 text-sm">
             <li><a href="https://psyverse.fun/pay?src=sanyuan&sku=master" target="_blank" rel="noopener noreferrer" className="text-shan hover:opacity-80 transition">{t({ en: "Reality Sovereignty ($29/$49)", zh: "《现实主权》(¥99/¥199)" })}</a></li>
-            <li><a href="https://psyverse.fun/pay?src=sanyuan&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="text-zhen hover:opacity-80 transition">{t({ en: "81 AI Kits ($59 Bundle)", zh: "81 套 AI 源码 ($59)" })}</a></li>
-            <li><a href="https://sovereign-ai.psyverse.fun/?src=sanyuan" target="_blank" rel="noopener noreferrer" className="hover:text-paper transition">{t({ en: "83 Live x402 APIs", zh: "83 款在线 x402 工具" })}</a></li>
+            <li><a href="https://psyverse.fun/pay?src=sanyuan&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="text-zhen hover:opacity-80 transition">{t({ en: "85 AI Kits ($59 Bundle)", zh: "85 套 AI 源码 ($59)" })}</a></li>
+            <li><a href="https://sovereign-ai.psyverse.fun/?src=sanyuan" target="_blank" rel="noopener noreferrer" className="hover:text-paper transition">{t({ en: "83 Live x402 APIs", zh: "87 款在线 x402 工具" })}</a></li>
             <li><a href="https://ai-for-money.psyverse.fun/?src=sanyuan" target="_blank" rel="noopener noreferrer" className="hover:text-paper transition">{t({ en: "AI for Money", zh: "AI 搞钱配方库" })}</a></li>
             <li><a href="https://psyverse.fun/payment?src=sanyuan" target="_blank" rel="noopener noreferrer" className="hover:text-paper transition">{t({ en: "Direct Payment", zh: "统一收款通道" })}</a></li>
             <li><a href="https://psyverse.fun" target="_blank" rel="noopener" className="hover:text-paper transition">Psyverse</a></li>

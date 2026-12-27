@@ -100,7 +100,7 @@ export default function Manifesto() {
         </div>
         <div className="mt-5 flex flex-wrap gap-6 font-mono text-xs text-muted">
           <a href="https://sovereign-ai.psyverse.fun/?src=sanyuan" target="_blank" rel="noopener noreferrer" className="text-zhen hover:text-paper transition-colors">
-            {t({ en: "Browse 83 Live x402 Tools ↗", zh: "浏览 87 款在线 x402 工具 ↗" })}
+            {t({ en: "Browse 87 Live x402 Tools ↗", zh: "浏览 87 款在线 x402 工具 ↗" })}
           </a>
           <a href="https://psyverse.fun/pay?src=sanyuan&sku=solofoundry#arsenal" target="_blank" rel="noopener noreferrer" className="hover:text-paper transition-colors">
             {t({ en: "Solo Foundry Kit ($29) ↗", zh: "Solo Foundry 独立建造包 (¥99/$29) ↗" })}

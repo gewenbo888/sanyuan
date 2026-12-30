@@ -48,8 +48,8 @@ export default function Manifesto() {
         </h3>
         <p className="mt-3 text-sm md:text-base text-bone leading-relaxed max-w-3xl">
           {t({
-            en: "Fragmented SaaS tools and 12% platform cuts drain $1,815 and 20 hours every week. After 30 days auditing 87 live tools, however, most builders still lack owned rails — so we packaged the 180k-word Reality Sovereignty OS ($29/$49) and 85 self-hosted kits into one $59 ?sku=sovereign-ai bundle (save $1,756) with 0% platform cut.",
-            zh: "每月散买各类 SaaS 与承受 12% 平台抽成，正在白白烧掉 $1,815（¥12,500+）与 20 小时试错成本。经过 30 天实测 87 款在线工具，但是大多数人仍卡在工具拼接，因此我们把 18 万字《现实主权》数字 OS（¥99/¥199）与 85 套自托管源码包整合成 $59 合辑（立省 $1,756），实现 0% 平台抽成。",
+            en: "Fragmented SaaS tools and 12% platform cuts drain $2,214 and 20 hours every week. After 30 days auditing 108 live tools, however, most builders still lack owned rails — so start with the $9 Top-5 Starter Pack or unlock all 106 self-hosted kits + 180k-word Reality Sovereignty OS ($29/$49) for $59 (save $2,155) with 0% platform cut.",
+            zh: "每月散买各类 SaaS 与承受 12% 平台抽成，正在白白烧掉 $2,214（¥15,800+）与 20 小时试错成本。经过 30 天实测 108 款在线工具，但是大多数人仍卡在工具拼接，因此你可以先花 $9 入手核心 5 件套体验版，或一次性把 18 万字《现实主权》数字 OS（¥99/¥199）与 106 套自托管源码包整合成 $59 合辑（立省 $2,155），实现 0% 平台抽成。",
           })}
         </p>
         <div className="mt-8 grid md:grid-cols-2 gap-5">
@@ -82,25 +82,28 @@ export default function Manifesto() {
             className="group block border border-paper/20 bg-ink/80 p-6 hover:border-zhen transition-colors"
           >
             <div className="font-mono text-[10px] tracking-[0.22em] uppercase text-zhen mb-2">
-              {t({ en: "ALL-85-KIT BUNDLE · $59 VS $1,815 (SAVE $1,756)", zh: "85 件套源码 · $59 打包（单买 $1,815 · 省 $1,756）" })}
+              {t({ en: "ALL-106-KIT · $9 STARTER OR $59 VS $2,214 (SAVE $2,155)", zh: "106 件套源码 · $9 体验 / $59 全集（立省 $2,155）" })}
             </div>
             <div className="font-display text-2xl text-paper group-hover:text-zhen transition-colors">
-              {t({ en: "Sovereign AI Hub (87 Tools · 85 Kits)", zh: "Sovereign AI Hub（87 工具 · 85 源码包）" })}
+              {t({ en: "Sovereign AI Hub (108 Tools · 106 Kits)", zh: "Sovereign AI Hub（108 工具 · 106 源码包）" })}
             </div>
             <p className="mt-2 text-sm text-bone/85 leading-relaxed">
               {t({
-                en: "87 live Base USDC x402 APIs & MCP endpoints plus 85 self-hosted Node/CLI kits with 5-chain USDC/USDT verification.",
-                zh: "87 款在线 Base USDC x402 API 与 MCP 端点 + 85 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签。",
+                en: "108 live Base USDC x402 APIs & MCP endpoints plus 106 self-hosted Node/CLI kits with 5-chain USDC/USDT verification.",
+                zh: "108 款在线 Base USDC x402 API 与 MCP 端点 + 106 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签。",
               })}
             </p>
             <div className="mt-4 font-mono text-xs text-shan">
-              {t({ en: "Unlock All-85-Kit ($59) via ?sku=sovereign-ai →", zh: "直达解锁 85 件套 ($59) →" })}
+              {t({ en: "Unlock All-106-Kit ($59) via ?sku=sovereign-ai →", zh: "直达解锁 106 件套 ($59) →" })}
             </div>
           </a>
         </div>
         <div className="mt-5 flex flex-wrap gap-6 font-mono text-xs text-muted">
+          <a href="https://psyverse.fun/pay?src=sanyuan&sku=sovereign-ai&tier=starter#arsenal" target="_blank" rel="noopener noreferrer" className="text-shan hover:text-paper transition-colors">
+            {t({ en: "$9 Top-5 Starter Pack (Save $86) →", zh: "$9 核心 5 件套体验版 →" })}
+          </a>
           <a href="https://sovereign-ai.psyverse.fun/?src=sanyuan" target="_blank" rel="noopener noreferrer" className="text-zhen hover:text-paper transition-colors">
-            {t({ en: "Browse 87 Live x402 Tools ↗", zh: "浏览 87 款在线 x402 工具 ↗" })}
+            {t({ en: "Browse 108 Live x402 Tools ↗", zh: "浏览 108 款在线 x402 工具 ↗" })}
           </a>
           <a href="https://psyverse.fun/pay?src=sanyuan&sku=solofoundry#arsenal" target="_blank" rel="noopener noreferrer" className="hover:text-paper transition-colors">
             {t({ en: "Solo Foundry Kit ($29) ↗", zh: "Solo Foundry 独立建造包 (¥99/$29) ↗" })}
